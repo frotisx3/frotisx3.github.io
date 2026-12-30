@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo, Ricardo Yael Gonzalez Navarrete</title>
+<meta name="author" content="Ricardo Yael Gonzalez Navarrete">
+<meta name="description" content="Recorrido por los sistemas de Ricardo Yael Gonzalez Navarrete, con datos ficticios y sin iniciar sesión.">
+<link rel="icon" href="img/icono.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/platypi.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/demo.css">
+<script>document.documentElement.classList.add('con-js')</script>
+</head>
+<body class="demo">
+<div class="telon" id="telon" aria-hidden="true" hidden><span id="telon-nombre"></span></div>
+<script src="js/telon.js"></script>
+<header class="demo-barra">
+  <h1><span id="nombre">Demo</span></h1>
+  <p id="aviso"></p>
+  <a class="boton boton-demo" id="volver" href="index.html">Volver al portafolio</a>
+</header>
+
+<main class="demo-cuerpo">
+  <nav class="demo-lista" aria-label="Pantallas de la demo"><ol id="lista"></ol></nav>
+  <section class="demo-escena" aria-live="polite">
+    <div class="demo-texto">
+      <h2 id="titulo"><span></span></h2>
+      <p id="texto"></p>
+    </div>
+    <div class="demo-mesa" id="mesa">
+      <div class="demo-marco" id="marco" tabindex="0" role="group" aria-label="Pantalla del sistema">
+        <div class="demo-pantalla" id="pantalla"><img id="imagen" src="data:," alt=""></div>
+      </div>
+    </div>
+    <div class="demo-pasos">
+      <button type="button" class="boton" id="anterior">Anterior</button>
+      <p id="pista"></p>
+      <button type="button" class="boton" id="siguiente">Siguiente</button>
+    </div>
+  </section>
+</main>
+<noscript><p class="demo-sin">Esta demo necesita JavaScript. Las mismas pantallas están en el <a href="index.html">portafolio</a>.</p></noscript>
+
+<script src="js/demos.js"></script>
+<script src="js/demo.js"></script>
+</body>
+</html>
