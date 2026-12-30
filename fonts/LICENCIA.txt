@@ -1,0 +1,5 @@
+Tipografías de este sitio, publicadas con la licencia SIL Open Font License 1.1
+https://opensource.org/licenses/OFL-1.1
+
+Platypi: https://github.com/d-sargent/platypi
+Ysabeau Office: https://github.com/CatharsisFonts/Ysabeau
